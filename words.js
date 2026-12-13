@@ -3,10 +3,10 @@
 // Впишите свои данные между кавычками. Пустая строка "" = кнопка скрыта.
 // =====================================================================
 const FEEDBACK = {
-  googleFormUrl: "",     // пример: "https://forms.gle/abc123"
-  whatsappNumber: "",    // только цифры, с кодом страны: "996700123456"
-  telegramUsername: "",  // без @: "my_username"
-  email: "",             // пример: "name@gmail.com"
+  googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfOYWpcKGSTZy12Jgm0JAr80SjGQv2vp6kp4x2naBhASHFlqg/viewform",     // пример: "https://forms.gle/abc123"
+  whatsappNumber: "996999120404",    // только цифры, с кодом страны: "996700123456"
+  telegramUsername: "zholochievislam",  // без @: "my_username"
+  email: "zholochiev111@gmail.com",             // пример: "name@gmail.com"
 };
 
 // =====================================================================
