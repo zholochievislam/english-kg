@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Англис тилин үйрөнөбүз</title>
+  <link rel="icon" href="images/tunduk.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ЭКРАН 1: Главная (уровень + категории) -->
+  <section id="home-screen">
+    <div class="ornament"></div>
+    <header class="logo">
+      <img src="images/tunduk.svg" alt="" width="44" height="44">
+      <h1>Англис тилин үйрөнөбүз</h1>
+    </header>
+
+    <div class="level-tabs">
+      <button class="level-tab" data-level="A1">A1<small>Башталгыч</small></button>
+      <button class="level-tab" data-level="A2">A2<small>Негизги</small></button>
+    </div>
+
+    <p class="hint">Темалардын бирин тандаңыз 👇</p>
+    <div id="category-list" class="category-list"></div>
+
+    <div id="home-feedback"></div>
+  </section>
+
+  <!-- ЭКРАН 2: Карточки -->
+  <section id="card-screen" hidden>
+    <div class="top-bar">
+      <button id="back-button" class="back-button">← Артка</button>
+      <span id="card-counter" class="counter">1 / 10</span>
+    </div>
+    <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+
+    <div id="card" class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <div id="card-english" class="card-english">mother</div>
+          <p class="tap-hint">👆 Котормосун көрүү үчүн басыңыз</p>
+        </div>
+        <div class="card-back">
+          <div id="card-kyrgyz" class="card-kyrgyz">эне</div>
+          <div id="card-english-small" class="card-english-small">mother</div>
+          <div id="card-example" class="card-example"></div>
+        </div>
+      </div>
+    </div>
+
+    <button id="speak-button" class="speak-button">🔊 Угуу</button>
+
+    <div id="answer-buttons" class="answer-buttons" hidden>
+      <button id="dont-know-button" class="answer dont-know">✗ Билбейм</button>
+      <button id="know-button" class="answer know">✓ Билем</button>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 3: Итог -->
+  <section id="result-screen" hidden>
+    <div class="result-box">
+      <div class="result-emoji">🎉</div>
+      <h2>Бүттү!</h2>
+      <p id="result-text" class="result-text"></p>
+      <button id="repeat-unknown-button" class="main-button">Билбегендерди кайталоо</button>
+      <button id="repeat-all-button" class="main-button secondary">🔁 Кайра баштоо</button>
+      <button id="home-button" class="main-button secondary">🏠 Башкы бет</button>
+    </div>
+    <div id="result-feedback"></div>
+  </section>
+
+  <script src="words.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
